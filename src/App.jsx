@@ -13,6 +13,7 @@ import CookiePolicy from './pages/CookiePolicy';
 import StackCards from './pages/StackCards';
 import StackCardsPrivacy from './pages/StackCardsPrivacy';
 import StackCardsDeleteAccount from './pages/StackCardsDeleteAccount';
+import AlMathuratPrivacy from './pages/AlMathuratPrivacy';
 import NotFound from './pages/NotFound';
 
 function App() {
@@ -32,6 +33,7 @@ function App() {
           <Route path="/careers" element={<Careers />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/cookie-policy" element={<CookiePolicy />} />
+          <Route path="/almathurat/privacy" element={<AlMathuratPrivacy />} />
           {/* Legacy StackCards routes — kept for existing users */}
           <Route path="/stackcards" element={<StackCards />} />
           <Route path="/stackcards/privacy" element={<StackCardsPrivacy />} />
